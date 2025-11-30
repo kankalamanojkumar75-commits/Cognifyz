@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.Color_picker {
+    text-align: center;
+    background-color: white;
+    font-weight: bold;
+    height: 100vh;
+}
+
+.buttons {
+    margin: 10px;
+}
+
+.button_1 {
+    height: 10vh;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 2px;
+    background-color: #e0e0e0;
+}
+
+.button_2 {
+    height: 10vh;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 2px;
+    background-color: #6fcf97;
+}
+
+.button_3 {
+    height: 10vh;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 2px;
+    background-color: #56ccf2;
+}
+
+.button_4 {
+    height: 10vh;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 2px;
+    background-color: #bb6bd9;
+}
+
+
+
+.heading {
+    margin-top: 200px;
+}
+
+.pera {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 24px;
+    font-weight: 500;
+    padding: 10px;
+    background-color: black;
+    border-radius: 10px;
+}
+
+.linkcolor {
+    color: #49a6e9;
+}
